@@ -1,8 +1,8 @@
 # SyriaTel_churn_prediction
 A model to predict whether SyriaTel customers will stop using the service (churn).
 ### Business understanding
-- **This is a binary classification to predict if customers will churn(stop) doing business with SyriaTel company or not.
-- ** The dataset of choice is from SyriaTel Customer churn, with features that will help to determine whether customers are lost or not.
+- This is a binary classification to predict if customers will churn doing business with SyriaTel company or not.
+- The dataset is from SyriaTel Customer churn, with features that will help to determine whether customers are lost or not.
 
 ### Solution
 Two classification models are built and compared:
